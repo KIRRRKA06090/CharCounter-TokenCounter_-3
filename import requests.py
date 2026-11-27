@@ -35,7 +35,6 @@ def count_chars_from_web(url):
         print(f"Произошла ошибка: {e}")
 
 # --- ЗАПУСК ---
-# Давай проверим статью про мангустов (раз мы недавно про них читали!)
-test_url = "https://example.com"
+test_url = "*your link here*"
 
 count_chars_from_web(test_url)
